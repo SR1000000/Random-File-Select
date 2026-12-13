@@ -2,6 +2,11 @@
 
 You have a collection of files that you want to visit randomly, because surprise is the spice of life.  Your collection has a backlog of files that haven't been visited lately, that you want to clear by visiting them randomly in a reasonable timeframe.  This program addresses both of these needs, allowing you to clear out your backlog while still visiting randomly, and works on any filetype extensions you choose. 
 
+.NET 10.0 desktop runtime required to be installed (50-60MB).
+
+<img width="648" height="631" alt="image" src="https://github.com/user-attachments/assets/23aa2ade-3af0-46fc-bd28-978fd4e25764" />
+
+
 ## Usage
 
 **Warning:** The .exe is unsigned, so Windows Defender (SmartScreen) may flag it or show a warning when it is first run.
